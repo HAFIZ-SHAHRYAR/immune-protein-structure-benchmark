@@ -1,0 +1,3 @@
+model,matched_ca,reference_mature_ca,canonical_length,ca_rmsd_angstrom,mean_ca_plddt
+AlphaFold DB v6,96,96,119,3.1019,97.63
+ESMFold,96,96,119,3.1021,90.75
